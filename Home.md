@@ -16,11 +16,11 @@ El alcance del proyecto se centra en la creación de un e-commerce de cohetes es
 
 Los actores involucrados en este proyecto pueden incluir:
 
-* Fundadores/Inversionistas: Las personas o empresas que financian y respaldan la creación del e-commerce.
-* Desarrolladores de Software: Un equipo de desarrolladores web y de software para crear y mantener la plataforma en línea.
-* Ingenieros y Diseñadores de Cohetes: Expertos en la industria espacial que diseñan y fabrican los cohetes personalizados.
-* Personal de Logística y Entrega: Responsables de la cadena de suministro, producción y entrega de los cohetes.
-* Entidades Reguladoras: Autoridades gubernamentales y agencias espaciales que supervisan y regulan las actividades espaciales.
+* **Fundadores/Inversionistas:** Las personas o empresas que financian y respaldan la creación del e-commerce.
+* **Desarrolladores de Software:** Un equipo de desarrolladores web y de software para crear y mantener la plataforma en línea.
+* **Ingenieros y Diseñadores de Cohetes:** Expertos en la industria espacial que diseñan y fabrican los cohetes personalizados.
+* **Personal de Logística y Entrega:** Responsables de la cadena de suministro, producción y entrega de los cohetes.
+* **Entidades Reguladoras:** Autoridades gubernamentales y agencias espaciales que supervisan y regulan las actividades espaciales.
 
 * ### Beneficio de la Propuesta:
 
