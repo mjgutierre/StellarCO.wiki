@@ -1,8 +1,12 @@
 Welcome to the StellarCO wiki!
 
 ## INTEGRANTES 
+* María José Gutiérrez estrada [mjgutierre](https://github.com/mjgutierre)
+* Tomas Calle Espinal [tomasCalletce]()
+* Sebastian Arias Usma [sebasarias17]()
 
 ## DESCRIPCION 
+Es un e-commerce de cohetes para las personas mas prestigiosas y millonarias de cada rincón del mundo, en este e-commerce pueden encontrar cohetes a su medida y a su necesidad para poder viajar al espacio con todas las comodidades.
 
 ## ENTREGABLES 
 * [Entregable #1](https://github.com/mjgutierre/StellarCO/wiki/Entregable-%231-–-Arquitectura-MVC)
