@@ -1,13 +1,16 @@
 - ## Logo equipo
 <Dele una identidad a su equipo, diseñe un logo que represente a su equipo. Coloque en este espacio el logo de su equipo (no importa si el logo no tiene nada que ver con su proyecto). Lea el siguiente texto para que entienda que tipo de logo esperamos. >
-COMMUNICATE TEAM PRESENCE
-Great project teams have a distinct personality. People look forward to meetings with them, because they know that they’ll see a well-prepared performance that makes everyone feel good. The documentation they produce is crisp, accurate, and consistent. The team speaks with one voice.
-There is a simple marketing trick that helps teams communicate as one: generate a brand. When you start a project, come up with a name for it, ideally something off-the-wall. (In the past, we’ve named projects after things such as killer parrots that prey on sheep, optical illusions, gerbils, cartoon characters, and mythical cities.) Spend 30 minutes coming up with a zany logo, and use it. Use your team’s name liberally when talking with people. It sounds silly, but it gives your team an identity to build on, and the world something memorable to associate with your work.
+
+### Paleta de colores
+
 
 - ## Modelo verbal definitivo
 
 ### Descripción
-El proyecto propuesto es la creación de un e-commerce especializado en la venta de cohetes diseñados para personas adineradas y prestigiosas de todo el mundo. El objetivo principal de este e-commerce es proporcionar una plataforma en línea donde los clientes puedan encontrar cohetes personalizados que se adapten a sus necesidades y deseos específicos para viajes espaciales lujosos y cómodos.
+
+El proyecto propuesto es una iniciativa centrada en el lanzamiento de un e-commerce especializado en la venta de cohetes espaciales diseñados exclusivamente para una audiencia global de personas adineradas y con prestigio. Este e-commerce representa una respuesta innovadora a la creciente demanda de viajes espaciales personalizados y de lujo. El objetivo principal es establecer una plataforma web que se convierta en el epicentro de la industria espacial personalizada, donde los clientes puedan explorar, personalizar y finalmente adquirir cohetes diseñados a medida para satisfacer sus necesidades y deseos específicos en cuanto a viajes espaciales.
+
+El proyecto involucra el desarrollo de un sitio web de comercio electrónico de élite, diseñado para proporcionar una experiencia de usuario excepcional. Este sitio es la puerta de entrada virtual a un mundo de posibilidades espaciales personalizadas con un amplio catálogo de cohetes personalizados que  abarca una variedad de modelos y configuraciones. Esto realizado con herramientas de personalización avanzadas que permiten a los clientes adaptar sus cohetes de acuerdo a una amplia gama de especificaciones.
 
 ### Alcance 
 
@@ -25,16 +28,16 @@ Los actores involucrados en este proyecto pueden incluir:
 
 ### Beneficio de la Propuesta:
 
-El beneficio principal de esta propuesta es ofrecer a las personas más prestigiosas y millonarias del mundo la oportunidad de viajar al espacio de manera exclusiva y personalizada. Algunos de los beneficios específicos incluyen:
+El beneficio principal de esta propuesta es ofrecer a las personas más prestigiosas y millonarias del mundo la oportunidad de viajar al espacio y la posibilidad de emprender un viaje espacial a bordo de un cohete diseñado específicamente para satisfacer sus preferencias individuales. Esto se traduce en una experiencia espacial completamente única y a medida.
+Además, dentro de estos cohetes se ofrecerán lujosas comodidades que transformarán los viajes espaciales en experiencias inolvidables de confort y lujo. Este proyecto permitirá a nuestros clientes aventureros explorar el espacio de una manera que solo unos pocos privilegiados pueden permitirse, lo que añadirá a su estatus y prestigio al convertirse en auténticos pioneros en la industria espacial personalizada.
 
-* Exclusividad: La posibilidad de tener un cohete diseñado a medida y adaptado a las preferencias individuales, lo que garantiza una experiencia espacial única.
-* Confort y Lujo: Ofrecer comodidades de lujo a bordo de los cohetes, como suites privadas, restaurantes gourmet y vistas panorámicas, para viajes espaciales inolvidables.
-* Aventura Única: Brindar la oportunidad de explorar el espacio y vivir una experiencia que muy pocos pueden permitirse.
-* Status y Prestigio: Atraer a una clientela exclusiva que busca demostrar su estatus y prestigio a través de aventuras espaciales personalizadas.
+- ## [Diagrama de clases](https://app.diagrams.net/#G1_Hz_C-_Wq2VojZhIMj70RPTuw8TV9WEV)
 
-
-- ## Diagrama de clases
 <Desarrolle el diagrama de clases del proyecto – este diagrama de clases se enfocará en el dominio de la aplicación (elementos del negocio). Enfóquese en los modelos, olvídese de los controladores, u otras clases adicionales programadas.>
+
+<p align="center">
+  <img src="https://github.com/mjgutierre/StellarCO/assets/68908889/6528b6db-512b-467d-861e-021eff0434dc" alt="StellarCO drawio" width="" height="" style="display: block; margin: auto;">
+</p>
 
 - ## Diagrama de arquitectura
 <Desarrolle un diagrama de la arquitectura MVC del proyecto, enfóquese en la relación entre los clientes y el servidor, y especifique claramente las capas MVC en el diagrama.>
