@@ -40,3 +40,7 @@ El beneficio principal de esta propuesta es ofrecer a las personas más prestigi
 <Desarrolle un diagrama de la arquitectura MVC del proyecto, enfóquese en la relación entre los clientes y el servidor, y especifique claramente las capas MVC en el diagrama.>
 
 5. ## Implementación en Laravel
+
+6. ## Funcionalidades interesantes 
+
+7. ## Pantallazos 
