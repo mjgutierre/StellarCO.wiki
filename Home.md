@@ -19,7 +19,7 @@ Los actores involucrados en este proyecto pueden incluir:
 * Personal de Logística y Entrega: Responsables de la cadena de suministro, producción y entrega de los cohetes.
 * Entidades Reguladoras: Autoridades gubernamentales y agencias espaciales que supervisan y regulan las actividades espaciales.
 
-* Beneficio de la Propuesta:
+* ### Beneficio de la Propuesta:
 
 El beneficio principal de esta propuesta es ofrecer a las personas más prestigiosas y millonarias del mundo la oportunidad de viajar al espacio de manera exclusiva y personalizada. Algunos de los beneficios específicos incluyen:
 
