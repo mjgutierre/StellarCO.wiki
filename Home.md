@@ -6,7 +6,9 @@ Welcome to the StellarCO wiki!
 * Sebastian Arias Usma [sebasarias17]()
 
 ## Descripción
-Es un e-commerce de cohetes para las personas mas prestigiosas y millonarias de cada rincón del mundo, en este e-commerce pueden encontrar cohetes a su medida y a su necesidad para poder viajar al espacio con todas las comodidades.
+El proyecto propuesto es la creación de un e-commerce especializado en la venta de cohetes diseñados para personas adineradas y prestigiosas de todo el mundo. El objetivo principal de este e-commerce es proporcionar una plataforma en línea donde los clientes puedan encontrar cohetes personalizados que se adapten a sus necesidades y deseos específicos para viajes espaciales lujosos y cómodos.
+
+
 
 ## Entregables
 * [Entregable #1](https://github.com/mjgutierre/StellarCO/wiki/Entregable-%231-–-Arquitectura-MVC)
