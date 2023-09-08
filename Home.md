@@ -19,7 +19,7 @@ El proyecto involucra el desarrollo de un sitio web de comercio electrónico de 
 
 Defina o (i) una guía de estilo de codificación manual que usted se invente, o (ii) explique cómo se debe usar Laravel Pint en su proyecto.
 
-**Laravel Pint **
+**Laravel Pint**
 
     ./vendor/bin/pint
 
