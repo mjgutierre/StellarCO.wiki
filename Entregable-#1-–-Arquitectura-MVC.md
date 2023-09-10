@@ -6,6 +6,9 @@
 
 ### Paleta de colores
 
+<p align="center">
+  <img src="https://github.com/mjgutierre/StellarCO/assets/68908889/5198902e-c450-447e-a1a1-837fe4f24992" alt="StellarCO colors" width="" height="" style="display: block; margin: auto;">
+</p>
 
 - ## Modelo verbal definitivo
 
