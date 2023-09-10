@@ -1,5 +1,8 @@
 - ## Logo equipo
-![StellarCo Logo](https://imgur.com/a/IqqG39u)
+<p align="center">
+  <img src="https://i.postimg.cc/K8yQsR6s/LOGO.png" alt="StellarCO Logo" width="" height="" style="display: block; margin: auto;">
+</p>
+
 
 ### Paleta de colores
 
