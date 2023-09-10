@@ -1,5 +1,5 @@
 - ## Logo equipo
-<Dele una identidad a su equipo, diseñe un logo que represente a su equipo. Coloque en este espacio el logo de su equipo (no importa si el logo no tiene nada que ver con su proyecto). Lea el siguiente texto para que entienda que tipo de logo esperamos. >
+![StellarCo Logo](https://imgur.com/a/IqqG39u)
 
 ### Paleta de colores
 
