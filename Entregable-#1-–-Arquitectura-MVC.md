@@ -51,5 +51,9 @@ Además, dentro de estos cohetes se ofrecerán lujosas comodidades que transform
 - ## Implementación en Laravel
 
 - ## Funcionalidades interesantes 
+* Filtración
+* Ordenar por mayor cantidad de Reviews
+* Estadísticas
+* Ordenar alfabéticamente o por precio
 
 - ## Pantallazos 
