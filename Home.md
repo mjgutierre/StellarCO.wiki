@@ -51,10 +51,10 @@ Reglas esenciales de programación para StellarCO en Laravel.
 
 en esta página describa cuales son las 4 funcionalidades interesantes, y en qué archivos están implementadas (especifique la línea exacta desde donde arranca la implementación).
 
-- [ ] Filtración
+- [X] Filtración
 - [ ] Ordenar por mayor cantidad de Reviews
-- [ ] Estadísticas
-- [ ] Ordenar alfabéticamente o por precio
+- [X] Estadísticas
+- [X] Ordenar alfabéticamente o por precio
 
 ## [Pantallazos](https://github.com/mjgutierre/StellarCO/wiki/Entregable-%231-–-Arquitectura-MVC#pantallazos)
 
