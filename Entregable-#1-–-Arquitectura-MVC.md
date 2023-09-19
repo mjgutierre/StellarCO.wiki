@@ -48,6 +48,10 @@ Además, dentro de estos cohetes se ofrecerán lujosas comodidades que transform
 - ## Diagrama de arquitectura
 <Desarrolle un diagrama de la arquitectura MVC del proyecto, enfóquese en la relación entre los clientes y el servidor, y especifique claramente las capas MVC en el diagrama.>
 
+<p align="center">
+  <img src="https://i.imgur.com/9YJ93Al.png" alt="StellarCO MVC diagram" width="" height="" style="display: block; margin: auto;">
+</p>
+
 - ## Implementación en Laravel
 
 - ## Funcionalidades interesantes 
