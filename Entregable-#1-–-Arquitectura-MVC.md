@@ -69,6 +69,17 @@ Además, dentro de estos cohetes se ofrecerán lujosas comodidades que transform
 </p>
 
 <p align="center">
-  <img src="https://github.com/mjgutierre/StellarCO/assets/68908889/2224efd0-0736-4779-994a-e563fa589a35" alt="StellarCO index" width="" height="" style="display: block; margin: auto;">
+  <img src="https://github.com/mjgutierre/StellarCO/assets/68908889/2224efd0-0736-4779-994a-e563fa589a35" alt="StellarCO show" width="" height="" style="display: block; margin: auto;">
 </p>
+
+<p align="center">
+  <img src="https://github.com/mjgutierre/StellarCO/assets/68908889/8e0e09e2-c330-4999-8393-980ca8f811fb" alt="StellarCO review" width="" height="" style="display: block; margin: auto;">
+</p>
+
+<p align="center">
+  <img src="https://github.com/mjgutierre/StellarCO/assets/68908889/e2bcd56e-aafe-4431-ac5e-2b944dbfa0d0" alt="StellarCO cart" width="" height="" style="display: block; margin: auto;">
+</p>
+
+
+
 
