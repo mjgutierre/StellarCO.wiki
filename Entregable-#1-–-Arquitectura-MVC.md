@@ -45,7 +45,7 @@ Además, dentro de estos cohetes se ofrecerán lujosas comodidades que transform
   <img src="https://github.com/mjgutierre/StellarCO/assets/68908889/6528b6db-512b-467d-861e-021eff0434dc" alt="StellarCO drawio" width="" height="" style="display: block; margin: auto;">
 </p>
 
-- ## [Diagrama de arquitectura] (https://drive.google.com/file/d/1wBQEAQgBIseH5rOgw62HsLkd0d8rbQMK/view?usp=sharing)
+- ## [Diagrama de arquitectura](https://app.diagrams.net/#G1wBQEAQgBIseH5rOgw62HsLkd0d8rbQMK)
 <Desarrolle un diagrama de la arquitectura MVC del proyecto, enfóquese en la relación entre los clientes y el servidor, y especifique claramente las capas MVC en el diagrama.>
 
 <p align="center">
