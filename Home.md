@@ -15,41 +15,11 @@ El proyecto involucra el desarrollo de un sitio web de comercio electrónico de 
 * [Entregable #1](https://github.com/mjgutierre/StellarCO/wiki/Entregable-%231-–-Arquitectura-MVC)
 * Entregable #2 
 
-## Guía de estilo de programación
+## (Guía de estilo de programación)[https://github.com/mjgutierre/StellarCO/wiki/Guías-de-estilo-de-programación]
 
-Defina o (i) una guía de estilo de codificación manual que usted se invente, o (ii) explique cómo se debe usar Laravel Pint en su proyecto.
-
-**Laravel Pint**
-
-    ./vendor/bin/pint
-
-## Reglas de programación
-
-Reglas esenciales de programación para StellarCO en Laravel. 
-
-* Reglas para controladores 
-1. No se hacen validaciones 
-1. Se deben tener en cada método el tipo de retorno
-1. Se deben tener en cada método el tipo de dato
-
-* Reglas para modelos
-1. Las validaciones de los datos se hacen en los modelos
-1. Se deben tener el comentario con la definición de los atributos del modelo junto a su tipo de dato 
-
-* Reglas para vistas
-
-1. Toda vista debe extender del layout app
-1. Todas las vistas deben ser Blade
-1. No se abre y cierra php dentro de las vistas
-1. Se debe trabajar con la misma paleta de colores y garantizar consistencia visual en toda la app
-
-* Reglas para rutas
-1. Toda ruta debe estar asociada a un controlador.
-1. Nombrar las rutas de igual manera **ej-> product.index, product.show**
+## (Reglas de programación)[https://github.com/mjgutierre/StellarCO/wiki/Reglas-de-programación]
 
 ## [Funcionalidades interesantes](https://github.com/mjgutierre/StellarCO/wiki/Entregable-%231-–-Arquitectura-MVC#funcionalidades-interesantes)
-
-en esta página describa cuales son las 4 funcionalidades interesantes, y en qué archivos están implementadas (especifique la línea exacta desde donde arranca la implementación).
 
 - [X] Filtración
 - [X] Ordenar usuarios
@@ -57,5 +27,3 @@ en esta página describa cuales son las 4 funcionalidades interesantes, y en qu�
 - [X] Ordenar alfabéticamente o por precio
 
 ## [Pantallazos](https://github.com/mjgutierre/StellarCO/wiki/Entregable-%231-–-Arquitectura-MVC#pantallazos)
-
-Tome un pantallazo de las 3 secciones más importantes de la aplicación y colóquelas en esta página.
