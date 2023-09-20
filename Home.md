@@ -2,8 +2,8 @@ Welcome to the StellarCO wiki!
 
 ## Integrantes
 * María José Gutiérrez estrada [mjgutierre](https://github.com/mjgutierre)
-* Tomas Calle Espinal [tomasCalletce]()
-* Sebastian Arias Usma [sebasarias17]()
+* Tomas Calle Espinal [tomasCalletce](https://github.com/tomasCalletce)
+* Sebastian Arias Usma [sebasarias17](https://github.com/sebasarias17)
 
 ## Descripción
 
