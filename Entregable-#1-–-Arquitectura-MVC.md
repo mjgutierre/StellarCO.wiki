@@ -39,14 +39,11 @@ Además, dentro de estos cohetes se ofrecerán lujosas comodidades que transform
 
 - ## [Diagrama de clases](https://app.diagrams.net/#G1_Hz_C-_Wq2VojZhIMj70RPTuw8TV9WEV)
 
-<Desarrolle el diagrama de clases del proyecto – este diagrama de clases se enfocará en el dominio de la aplicación (elementos del negocio). Enfóquese en los modelos, olvídese de los controladores, u otras clases adicionales programadas.>
-
 <p align="center">
   <img src="https://github.com/mjgutierre/StellarCO/assets/68908889/6528b6db-512b-467d-861e-021eff0434dc" alt="StellarCO drawio" width="" height="" style="display: block; margin: auto;">
 </p>
 
 - ## [Diagrama de arquitectura](https://app.diagrams.net/#G1wBQEAQgBIseH5rOgw62HsLkd0d8rbQMK)
-<Desarrolle un diagrama de la arquitectura MVC del proyecto, enfóquese en la relación entre los clientes y el servidor, y especifique claramente las capas MVC en el diagrama.>
 
 <p align="center">
   <img src="https://i.imgur.com/znSD6Lw.png" alt="StellarCO MVC diagram" width="" height="" style="display: block; margin: auto;">
