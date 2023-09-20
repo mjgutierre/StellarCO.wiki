@@ -60,3 +60,7 @@ Además, dentro de estos cohetes se ofrecerán lujosas comodidades que transform
 * Ordenar alfabéticamente o por cantidad
 
 - ## Pantallazos 
+<p align="center">
+  <img src="https://github.com/mjgutierre/StellarCO/assets/68908889/c169cfc4-857c-484d-af0a-7cf217e9ae6b" alt="StellarCO index" width="" height="" style="display: block; margin: auto;">
+</p>
+
