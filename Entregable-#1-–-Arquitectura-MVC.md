@@ -52,12 +52,11 @@ Además, dentro de estos cohetes se ofrecerán lujosas comodidades que transform
   <img src="https://i.imgur.com/9YJ93Al.png" alt="StellarCO MVC diagram" width="" height="" style="display: block; margin: auto;">
 </p>
 
-- ## Implementación en Laravel
 
 - ## Funcionalidades interesantes 
 * Filtración
-* Ordenar por mayor cantidad de Reviews
+* Listar usuarios
 * Estadísticas
-* Ordenar alfabéticamente o por precio
+* Ordenar alfabéticamente o por cantidad
 
 - ## Pantallazos 
