@@ -49,7 +49,7 @@ Además, dentro de estos cohetes se ofrecerán lujosas comodidades que transform
 <Desarrolle un diagrama de la arquitectura MVC del proyecto, enfóquese en la relación entre los clientes y el servidor, y especifique claramente las capas MVC en el diagrama.>
 
 <p align="center">
-  <img src="https://imgur.com/znSD6Lw" alt="StellarCO MVC diagram" width="" height="" style="display: block; margin: auto;">
+  <img src="https://i.imgur.com/znSD6Lw.png" alt="StellarCO MVC diagram" width="" height="" style="display: block; margin: auto;">
 </p>
 
 
