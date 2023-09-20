@@ -52,7 +52,7 @@ Reglas esenciales de programación para StellarCO en Laravel.
 en esta página describa cuales son las 4 funcionalidades interesantes, y en qué archivos están implementadas (especifique la línea exacta desde donde arranca la implementación).
 
 - [X] Filtración
-- [ ] Ordenar usuarios
+- [X] Ordenar usuarios
 - [X] Estadísticas
 - [X] Ordenar alfabéticamente o por precio
 
