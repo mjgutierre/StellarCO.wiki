@@ -1,9 +1,10 @@
 
-Reglas esenciales de programación para StellarCO en Laravel. 
+### Reglas esenciales de programación para StellarCO en Laravel. 
 
 Las reglas de programación de StellarCO tienen como objetivo establecer un conjunto de prácticas comunes que hacen que el código sea más legible, mantenible, consistente y que nos ayuden reducir errores así como facilitar la lectura de nuestro proyecto.
 Al seguir reglas de programación, los desarrolladores de nuestro equipo pueden escribir código de alta calidad que sea más fácil de mantener y comprender, lo que en última instancia contribuye al éxito de StellarCO.
 
+### Reglas para las diferentes carpetas de nuestro StellarCO
 
 * Reglas para controladores 
 1. No se hacen validaciones de tipo request
