@@ -1,6 +1,6 @@
 # Diagrama de clases actualizado:
 <p align="center">
-  <img src="https://imgur.com/a/rWjrjRJ" alt="StellarCO drawio" width="" height="" style="display: block; margin: auto;">
+  <img src="https://i.imgur.com/KhEHfki.png" alt="StellarCO MVC diagram" width="" height="" style="display: block; margin: auto;">
 </p>
 
 # Diagrama de arquitectura actualizado:
