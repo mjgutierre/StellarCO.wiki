@@ -13,7 +13,7 @@ El proyecto involucra el desarrollo de un sitio web de comercio electrónico de 
 
 ## Entregables
 * [Entregable #1](https://github.com/mjgutierre/StellarCO/wiki/Entregable-%231-–-Arquitectura-MVC)
-* [Entregable #2](https://github.com/mjgutierre/StellarCO/wiki/Entregable-%23-2)
+* [Entregable #2](https://github.com/mjgutierre/StellarCO/wiki/Entregable-%232)
 
 ## [Guía de estilo de programación](https://github.com/mjgutierre/StellarCO/wiki/Guías-de-estilo-de-programación)
 
